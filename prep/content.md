@@ -16,7 +16,7 @@ Topic: **Aristry**
   * [The website itself](https://www.piskelapp.com/p/create/sprite/)
  
  * Kleki
-   *Kleki is another art website but unlike Piskel, pixel art is not the only art you could make.
+   * Kleki is another art website but unlike Piskel, pixel art is not the only art you could make.
 ## Hardware
 #### Simple
 * A White board
