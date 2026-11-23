@@ -17,6 +17,7 @@ Topic: **Aristry**
  
  * Kleki
    * Kleki is another art website but unlike Piskel, pixel art is not the only art you could make.
+   * [Kleki's keys](https://kleki.com/)
 ## Hardware
 #### Simple
 * A White board
@@ -37,5 +38,5 @@ Topic: **Aristry**
 * Holographic animations/art. 
   * Using a sort of tablet like device, the user could draw on the tablet itself and then upload the drawing as a hologram.
   * The hologram animation itself can be as long as 12 hours.
-  * The device needs to be charged with a special type of charger that, in itself, requires a special type of substance.
-  * 
+  * The tablet needs to be charged with a special type of charger that, in itself, requires a special type of substance.
+  * You can switch/make more frames in the animation by connecting the tablet to your phone or computer.
