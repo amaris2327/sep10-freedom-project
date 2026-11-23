@@ -14,6 +14,9 @@ Topic: **Aristry**
   * Important: AI cannot be used in this website, you have to do everything yourself.
   * It runs on basically everything you can think of so you don't have to worry about being excluded from it.
   * [The website itself](https://www.piskelapp.com/p/create/sprite/)
+ 
+ * Kleki
+   *Kleki is another art website but unlike Piskel, pixel art is not the only art you could make.
 ## Hardware
 #### Simple
 * A White board
@@ -31,5 +34,8 @@ Topic: **Aristry**
   * Harder to erase mistakes you make.
 
 ## Part B: possible future technology
-* Idea
-  * Detail
+* Holographic animations/art. 
+  * Using a sort of tablet like device, the user could draw on the tablet itself and then upload the drawing as a hologram.
+  * The hologram animation itself can be as long as 12 hours.
+  * The device needs to be charged with a special type of charger that, in itself, requires a special type of substance.
+  * 
