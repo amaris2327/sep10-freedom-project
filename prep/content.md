@@ -40,3 +40,4 @@ Topic: **Aristry**
   * The hologram animation itself can be as long as 12 hours.
   * The tablet needs to be charged with a special type of charger that, in itself, requires a special type of substance.
   * You can switch/make more frames in the animation by connecting the tablet to your phone or computer.
+  * Animations are saved/stored internally.
