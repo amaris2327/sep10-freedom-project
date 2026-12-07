@@ -2,8 +2,8 @@
 Topic: **Aristry**
 
 ## Overview/Introduction/Context
-* Text
-* Text
+* Context: I am a 10th grader (at the time of writing this anyways) in a SEP 10 class. I have always been about art and drawing in general. With the knowledge that there are some websites on the internet that allow you to draw and digitize art, of course I would try to find some that I could use for myself!
+* Overview:
 
 ## Part A: Art Revolutionizing technology (ART)
 
