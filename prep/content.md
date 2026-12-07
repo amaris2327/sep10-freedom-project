@@ -3,7 +3,7 @@ Topic: **Aristry**
 
 ## Overview/Introduction/Context
 * Context: I am a 10th grader (at the time of writing this anyways) in a SEP 10 class. I have always been about art and drawing in general. With the knowledge that there are some websites on the internet that allow you to draw and digitize art, of course I would try to find some that I could use for myself!
-* Overview: This content markdown will go in about different niche websites that exist on the internet where the main focus is artistry of some kind.
+* Overview: This content markdown will go in about different niche websites that exist on the internet where the main focus is artistry of some kind. Whether it's pixels or not, public or private, there's art galore in these sites.
 
 ## Part A: Art Revolutionizing technology (ART)
 
