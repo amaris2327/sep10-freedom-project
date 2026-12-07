@@ -5,7 +5,7 @@ Topic: **Aristry**
 * Text
 * Text
 
-## Part A: existing technology
+## Part A: Art Revolutionizing technology (ART)
 
 ## Software
 ##### Personal
@@ -34,7 +34,7 @@ Topic: **Aristry**
   * Kinda expensive, usually coming out between $40-60.
   * Harder to erase mistakes you make.
 
-## Part B: possible future technology
+## Part B: Future Art Technology (FAT)
 * Holographic animations/art. 
   * Using a sort of tablet like device, the user could draw on the tablet itself and then upload the drawing as a hologram.
   * The hologram animation itself can be as long as 12 hours.
