@@ -5,7 +5,7 @@ Blog #3 on my quest for digital artistry. I'm not having any luck so far. Beside
 ```bash
 /root # mkdir star-bos
 ```
-
+In order to move between directories, I'd have to use "cd".
 [Previous](entry02.md) | [Next](entry04.md)
 
 [Home](../README.md)
