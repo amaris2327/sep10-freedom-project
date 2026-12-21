@@ -5,7 +5,7 @@ Blog #3 on my quest for digital artistry. I'm not having any luck so far. Beside
 ```bash
 /root # mkdir star-bos
 ```
-In order to move between directories, I'd have to use "cd", which stands for "change directory, and to make text files I have to use "touch" for some reason. I'm not sure why it's that way. TO check what's in a directory, I'd have to use "ls" which stands for "list", which is actually accurate with what you're trying to do. This is what it would look like:
+In order to move between directories, I'd have to use "cd", which stands for "change directory, and to make text files I have to use "touch" for some reason. I'm not sure why it's that way. To check what's in a directory, I'd have to use "ls" which stands for "list", which is actually accurate with what you're trying to do. This is what it would look like:
 ```bash
 /root # mkdir star-boss
 /root # cd star-boss
